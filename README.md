@@ -1,16 +1,84 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Loan EMI Calculator
 
-Currently, two official plugins are available:
+A simple and responsive Loan EMI Calculator built using React and Vite as part of the Credit Samadhaan assignment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+This application calculates the monthly Equated Monthly Instalment (EMI), total interest payable, and total repayment amount based on the loan amount, annual interest rate, and loan tenure.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Enter loan amount in Indian Rupees (₹).
+- Enter annual interest rate.
+- Enter loan tenure in months.
+- Calculate monthly EMI.
+- Display total interest payable.
+- Display total repayment amount.
+- Input validation for invalid values.
+- Supports zero-interest loans.
+- Responsive and user-friendly interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+## EMI Formula
+
+EMI = P × R × (1 + R)^N / ((1 + R)^N - 1)
+
+Where:
+
+- P = Principal loan amount
+- R = Monthly interest rate (Annual rate / 12 / 100)
+- N = Loan tenure in months
+
+For zero-interest loans:
+
+EMI = Principal Amount / Number of Months
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   git clone https://github.com/sreekanthgente/credit-samadhaan-emi-calculator.git
+
+2. Navigate to the project folder:
+
+   cd credit-samadhaan-emi-calculator
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open the local URL displayed in the terminal.
+
+## Sample Calculation
+
+| Input | Value |
+|---|---:|
+| Loan Amount | ₹5,00,000 |
+| Annual Interest Rate | 9% |
+| Loan Tenure | 60 Months |
+
+### Expected Results
+
+| Output | Value |
+|---|---:|
+| Monthly EMI | ₹10,379.18 |
+| Total Interest | ₹1,22,750.66 |
+| Total Payment | ₹6,22,750.66 |
+
+## Author
+
+Sreekanth Gente
+
+GitHub: https://github.com/sreekanthgente
